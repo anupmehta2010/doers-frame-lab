@@ -9,8 +9,8 @@ A production-ready **PFP frame, Builder ID, and three-person Crew Poster generat
 **DOERS**
 
 - [@anupmehta2010](https://x.com/anupmehta2010)
-- [@lakshmi_m_16](https://x.com/lakshmi_m_16)
-- [@Shlok467](https://x.com/Shlok467)
+- [@lakshmi16](https://x.com/lakshmi16)
+- [@shlok467](https://x.com/shlok467)
 
 ## What ships
 

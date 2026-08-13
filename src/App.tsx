@@ -613,7 +613,7 @@ export default function App() {
       </main>
 
       <footer>
-        <div><strong>DOERS</strong><span><a href="https://x.com/anupmehta" target="_blank" rel="noreferrer">@anupmehta</a> · <a href="https://x.com/lakshmi16" target="_blank" rel="noreferrer">@lakshmi16</a> · <a href="https://x.com/shlok467" target="_blank" rel="noreferrer">@shlok467</a></span></div>
+        <div><strong>DOERS</strong><span><a href="https://x.com/anupmehta2010" target="_blank" rel="noreferrer">@anupmehta2010</a> · <a href="https://x.com/lakshmi16" target="_blank" rel="noreferrer">@lakshmi16</a> · <a href="https://x.com/shlok467" target="_blank" rel="noreferrer">@shlok467</a></span></div>
         <p>Built for HH Goa 2026 Open Trials · Task 01</p>
         <a href="https://hacker-house-goa-2026.devfolio.co/overview" target="_blank" rel="noreferrer">EVENT PAGE <ArrowUpRight size={14} /></a>
       </footer>
