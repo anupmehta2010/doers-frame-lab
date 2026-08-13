@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#075c35"/>
+  <circle cx="1000" cy="118" r="190" fill="#fee101"/>
+  <path d="M0 520 Q150 430 300 520 T600 520 T900 520 T1200 520 V630 H0Z" fill="#fff5d2"/>
+  <path d="M0 550 Q150 460 300 550 T600 550 T900 550 T1200 550" fill="none" stroke="#ee2a7b" stroke-width="14"/>
+  <g fill="#fff5d2" font-family="monospace"><text x="70" y="90" font-size="22" letter-spacing="5">TEAM DOERS / HH GOA 2026</text><text x="70" y="260" font-size="96" font-weight="800">FRAME LAB</text><text x="75" y="330" font-size="29">Upload. Auto-frame. Ship to X.</text></g>
+  <rect x="74" y="378" width="360" height="68" fill="#fee101" stroke="#052e20" stroke-width="4"/><text x="105" y="422" fill="#052e20" font-family="monospace" font-size="24" font-weight="700">#FRAMEINGOA ↗</text>
+  <text x="870" y="190" fill="#075c35" font-family="monospace" font-size="36" font-weight="800" transform="rotate(-9 870 190)">BUILD / SHIP</text>
+</svg>

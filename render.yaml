@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: doers-frame-lab
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENABLE_SHARE_LINKS
+        value: "1"
+      - key: SHARE_TTL_HOURS
+        value: "168"
