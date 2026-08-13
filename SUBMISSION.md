@@ -10,7 +10,7 @@ Do not submit until the public deployment and every action below have been teste
 
 ## Final 15-minute launch checklist
 
-- [ ] Push this repository to GitHub.
+- [x] Push this repository to GitHub: https://github.com/anupmehta2010/doers-frame-lab
 - [ ] Deploy with the included Dockerfile / Render blueprint.
 - [ ] Open the public URL on one phone and one desktop browser.
 - [ ] Replace the placeholder stack/role for Anup, Lakshmi, and Shlok.
@@ -25,7 +25,7 @@ Do not submit until the public deployment and every action below have been teste
 
 ## Recommended X launch post
 
-> We’re DOERS — @anupmehta, @lakshmi16 & @shlok467.
+> We're DOERS — @anupmehta2010, @lakshmi_m_16 & @Shlok467.
 >
 > We built a no-login HH Goa Frame Lab: Builder IDs, PFP frames, and a 3-person crew poster — with local AI face/orientation alignment, automatic photo-aware themes, iPhone HEIC support, a one-click Team Kit, full-res PNG export, and an actual image-preview share flow.
 >
@@ -41,7 +41,7 @@ Do not submit until the public deployment and every action below have been teste
 
 ## Individual post variants
 
-### @anupmehta
+### @anupmehta2010
 
 > Passport stamped. I’m Anup Mehta from Team DOERS.
 >
