@@ -25,7 +25,7 @@ Do not submit until the public deployment and every action below have been teste
 
 ## Recommended X launch post
 
-> We're DOERS — @anupmehta2010, @lakshmi16 & @shlok467.
+> We're DOERS — @anupmehta2010, @lakshmi_m_16 & @shlok467.
 >
 > We built a no-login HH Goa Frame Lab: Builder IDs, PFP frames, and a 3-person crew poster — with local AI face/orientation alignment, automatic photo-aware themes, iPhone HEIC support, a one-click Team Kit, full-res PNG export, and an actual image-preview share flow.
 >
@@ -77,7 +77,7 @@ Do not submit until the public deployment and every action below have been teste
 
 **One-liner:** A privacy-first, no-login HH Goa 2026 Builder ID, PFP, and three-person crew-frame generator with smart focal cropping, HEIC support, high-resolution Canvas export, native file sharing, and dynamic X preview links.
 
-**Team:** DOERS — @anupmehta2010, @lakshmi16, @shlok467
+**Team:** DOERS — @anupmehta2010, @lakshmi_m_16, @shlok467
 
 **Live link:** [PUBLIC URL]
 

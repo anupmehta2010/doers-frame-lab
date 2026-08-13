@@ -41,7 +41,7 @@ export function buildCaption(
 }
 
 export function xIntent(caption: string, shareUrl?: string) {
-  const handles = '\n\n@anupmehta2010 @lakshmi16 @shlok467'
+  const handles = '\n\n@anupmehta2010 @lakshmi_m_16 @shlok467'
   const fullCaption = caption + handles
   const params = new URLSearchParams({ text: fullCaption })
   if (shareUrl) params.set('url', shareUrl)
